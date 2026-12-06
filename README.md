@@ -104,4 +104,130 @@ Key activities:
 
 Relevant files and data:
 
-- `data/data/clean/sub
+- `data/data/clean/subscribers.csv`
+- `data/data/clean/recharges.csv`
+- `data/data/clean/plans.csv`
+- `data/tataplay.db`
+- `sql/queries.sql`
+
+### Part B – Customer Churn Prediction
+
+This part focuses on predicting which subscribers are likely to churn.
+
+Key activities:
+
+- Preparing model features.
+- Splitting data into training, validation, and test sets.
+- Building machine learning pipelines.
+- Training churn prediction models.
+- Evaluating model performance.
+- Generating churn probability scores.
+
+Relevant files:
+
+- `part_b/model_features.py`
+- `part_b/train_model.py`
+- `part_b/evaluate_model.py`
+
+### Part C – Customer Segmentation and Revenue Prediction
+
+This part focuses on understanding customer groups and estimating customer spending.
+
+Key activities:
+
+- Grouping subscribers into meaningful customer segments.
+- Analysing customer behaviour.
+- Building spending prediction models.
+- Identifying revenue-at-risk opportunities.
+- Supporting retention prioritisation.
+
+Relevant files:
+
+- `part_c/segmentation.py`
+- `part_c/revenue_prediction.py`
+
+### Part D – Retention and Support Copilot
+
+This part focuses on customer support ticket processing and retention assistance.
+
+Key activities:
+
+- Classifying customer support tickets.
+- Extracting useful information from tickets.
+- Using language model workflows.
+- Implementing retrieval-augmented generation (RAG).
+- Generating retention briefs.
+- Evaluating RAG performance.
+
+Relevant files:
+
+- `part_d/copilot.py`
+- `part_d/llm_client.py`
+- `part_d/rag_system.py`
+- `part_d/ticket_classifier.py`
+- `part_d/ticket_extraction.py`
+- `mock_llm.py`
+
+## 5. Technologies Used
+
+- **Python** – Main programming language.
+- **Pandas** – Data cleaning and manipulation.
+- **NumPy** – Numerical operations.
+- **Scikit-learn** – Machine learning and model evaluation.
+- **SQLite** – Database management and SQL analysis.
+- **Joblib** – Saving trained machine learning models.
+- **RAG** – Retrieval-augmented generation workflow.
+- **LLM** – Language model-based support processing.
+
+## 6. Installation and Setup
+
+### Step 1: Clone the repository
+
+```bash
+git clone https://github.com/harshaoduri9/Tata-Play-Retention-Copilot.git
+```
+
+### Step 2: Open the project folder
+
+```bash
+cd Tata-Play-Retention-Copilot
+```
+
+### Step 3: Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+## 7. Project Outputs
+
+The generated project outputs are stored in the root `outputs/` folder.
+
+| File | Description |
+|---|---|
+| `churn_model.joblib` | Trained customer churn prediction model |
+| `test_scores.csv` | Customer churn prediction scores |
+| `spend_model.joblib` | Trained customer spending prediction model |
+| `segments.csv` | Customer segmentation results |
+| `retention_priority.csv` | Customer retention priority results |
+| `retention_briefs.jsonl` | Generated customer retention briefs |
+| `ticket_classification.csv` | Customer support ticket classification results |
+| `ticket_extractions.jsonl` | Extracted information from support tickets |
+| `rag_eval.csv` | RAG evaluation results |
+
+## 8. Expected Outcome
+
+The project aims to demonstrate how data analytics, machine learning, and language model workflows can be combined to:
+
+- Understand subscriber behaviour.
+- Identify customers at risk of leaving.
+- Support customer segmentation.
+- Estimate customer spending.
+- Prioritise retention activities.
+- Improve customer support ticket processing.
+
+## 9. Author
+
+**Harsha Oduri**
+
+Tata Play Subscriber Retention and Support Copilot – Machine Learning Project.
