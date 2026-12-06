@@ -231,3 +231,9 @@ The project aims to demonstrate how data analytics, machine learning, and langua
 **Harsha Oduri**
 
 Tata Play Subscriber Retention and Support Copilot – Machine Learning Project.
+
+# Tata Play Subscriber Retention and Support Copilot
+
+**GitHub Repository:** [View Project on GitHub](https://github.com/harshaoduri9/Tata-Play-Retention-Copilot)
+
+A machine learning and data analytics project for subscriber churn prediction, customer segmentation, revenue prediction, and AI-powered customer support.
